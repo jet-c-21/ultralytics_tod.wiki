@@ -8,7 +8,7 @@ This branch will remain unchanged, serving solely to sync the fork with the offi
 
 - **Commit ID**: `efb0c17881eb613e1fe403eb3a629fe19b9b70ae`
 - **Details**: This commit is 4 commits ahead of the tag [`v8.2.103`](https://github.com/ultralytics/ultralytics/releases/tag/v8.2.103) in the `main` branch of official repository. 
-- In the official `main` branch, the next commit after this (`efb0c1`) is the tag [`v8.3.0`](https://github.com/ultralytics/ultralytics/releases/tag/v8.3.0).
+- In the official `main` branch, the next commit after this (`efb0c1`) is the tag [`v8.3.0`].(https://github.com/ultralytics/ultralytics/releases/tag/v8.3.0). Which is the very first tag includes Yolo V11 modules
 
 ## `yolov8/main`
 
