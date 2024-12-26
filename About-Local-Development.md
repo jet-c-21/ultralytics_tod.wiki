@@ -4,6 +4,13 @@
 conda create -y --name=yolov8-tod-py12 python=3.12
 ```
 
+install all requirements for `ultralytics` except the main package, ensure we are using the source code in the repo
+
+```bash
+pip install ultralytics && pip uninstall -y --no-deps ultralytics
+```
+
+
 # using `ichase_utils`
 
 ## clone repo
