@@ -10,6 +10,12 @@ install all requirements for `ultralytics` except the main package, ensure we ar
 conda activate yolov8-tod-py12 && python -m pip install --upgrade pip && pip install ultralytics && pip uninstall -y --no-deps ultralytics
 ```
 
+or
+
+```bash
+conda activate yolov8-tod-py12 && python -m pip install --upgrade pip && pip install ultralytics && pip uninstall -y ultralytics
+```
+
 
 # using `ichase_utils`
 
